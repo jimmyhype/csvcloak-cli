@@ -1,0 +1,47 @@
+{
+  "name": "csvcloak",
+  "version": "0.1.0",
+  "description": "100% offline, zero-upload bank & accounting CSV PII anonymizer, free-text memo scrubber, AES-256-GCM encrypted token map vault, and round-trip AI output re-hydrator CLI.",
+  "type": "module",
+  "bin": {
+    "csvcloak": "bin/csvcloak.mjs"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "LICENSE",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "keywords": [
+    "csv",
+    "anonymizer",
+    "pii",
+    "redaction",
+    "tokenization",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "quickbooks",
+    "xero",
+    "accounting",
+    "bookkeeping",
+    "offline",
+    "cli"
+  ],
+  "author": "Hype Support <jimmywosupport@proton.me>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jimmyhype/csvcloak-cli.git"
+  },
+  "homepage": "https://csvcloak.hype-support.workers.dev/",
+  "bugs": {
+    "url": "https://github.com/jimmyhype/csvcloak-cli/issues"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
