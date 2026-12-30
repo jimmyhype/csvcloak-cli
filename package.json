@@ -1,7 +1,7 @@
 {
   "name": "csvcloak",
-  "version": "0.2.1",
-  "description": "100% offline, zero-upload bank & accounting CSV PII anonymizer, free-text memo scrubber, AES-256-GCM encrypted token map vault, and round-trip AI output re-hydrator CLI.",
+  "version": "0.5.0",
+  "description": "100% local bank CSV & OFX/QFX/QBO PII anonymizer, folder watcher, optional SimpleFIN Bridge scrubber, AES-256-GCM token vault, and zero-cloud-PII stdio MCP server for Claude Desktop, Cursor & Antigravity.",
   "type": "module",
   "bin": {
     "csvcloak": "bin/csvcloak.mjs"
@@ -29,7 +29,21 @@
     "accounting",
     "bookkeeping",
     "offline",
-    "cli"
+    "cli",
+    "mcp",
+    "model-context-protocol",
+    "claude-desktop",
+    "cursor",
+    "antigravity",
+    "windsurf",
+    "ofx",
+    "qfx",
+    "qbo",
+    "simplefin",
+    "monarch",
+    "ynab",
+    "copilot",
+    "tiller"
   ],
   "author": "Hype Support <jimmywosupport@proton.me>",
   "license": "MIT",
