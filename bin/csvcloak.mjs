@@ -21,7 +21,7 @@ import {
   rehydrateText,
 } from '../lib/core.mjs';
 
-const VERSION = '0.2.0';
+const VERSION = '0.2.1';
 const WEB_URL = 'https://csvcloak.com/';
 
 function printHelp() {
@@ -39,7 +39,7 @@ USAGE:
   csvcloak --help
 
 OPTIONS:
-  --preset <id>          Force preset: chase|bofa|citi|amex|capital_one|mercury|brex|qbo|xero|gusto|stripe|paypal|generic
+  --preset <id>          Force preset: chase|bofa|citi|amex|capital_one|wells_fargo|td_bank|mercury|relay|brex|ramp|wise|qbo|xero|wave|gusto|stripe|paypal|generic
   --keep <a,b,c>         Comma-separated terms to keep unmasked (e.g. "AWS,Stripe Fee")
   --rules <a,b:PERSON>   Comma-separated extra terms to force-mask (optional :CATEGORY)
   --no-memo-scrub        Skip free-text Memo/Description scrubbing

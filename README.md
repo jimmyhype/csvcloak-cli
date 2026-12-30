@@ -20,9 +20,9 @@ npx csvcloak rehydrate ai-output.csv --map map.json --out restored.csv
 npx csvcloak rehydrate ai-output.csv --map map.enc.json --out restored.csv --passphrase "your-secret-phrase"
 ```
 
-## Supported Auto-Detect Presets
+## Supported Auto-Detect Presets (18 + Generic)
 
-Chase, Bank of America, Citibank, American Express, Capital One, Mercury, Brex, QuickBooks Online (QBO), Xero, Gusto, Stripe, PayPal, and generic custom CSVs.
+Chase, Bank of America, Citibank, American Express, Capital One, Wells Fargo, TD Bank, Mercury, Relay Financial, Brex, Ramp, Wise (TransferWise), QuickBooks Online (QBO), Xero, Wave Accounting, Gusto, Stripe, PayPal, and generic custom CSVs.
 
 ## Privacy & Honesty Notice
 

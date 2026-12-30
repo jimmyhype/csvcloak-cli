@@ -9,7 +9,7 @@ const BIN = path.resolve('bin/csvcloak.mjs');
 
 test('csvcloak CLI --version', () => {
   const out = execFileSync(process.execPath, [BIN, '--version'], { encoding: 'utf8' }).trim();
-  assert.equal(out, '0.2.0');
+  assert.equal(out, '0.2.1');
 });
 
 test('csvcloak CLI sample -> mask -> rehydrate plaintext & encrypted round-trip', () => {
