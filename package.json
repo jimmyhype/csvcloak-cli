@@ -1,6 +1,6 @@
 {
   "name": "csvcloak",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "100% offline, zero-upload bank & accounting CSV PII anonymizer, free-text memo scrubber, AES-256-GCM encrypted token map vault, and round-trip AI output re-hydrator CLI.",
   "type": "module",
   "bin": {
@@ -37,7 +37,7 @@
     "type": "git",
     "url": "git+https://github.com/jimmyhype/csvcloak-cli.git"
   },
-  "homepage": "https://csvcloak.hype-support.workers.dev/",
+  "homepage": "https://csvcloak.com/",
   "bugs": {
     "url": "https://github.com/jimmyhype/csvcloak-cli/issues"
   },

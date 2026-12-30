@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * CSVCloak CLI — 100% Offline, Zero-Upload Bank & Accounting CSV PII Anonymizer + Re-Hydrator
- * Web UI: https://csvcloak.hype-support.workers.dev/
+ * Web UI: https://csvcloak.com/
  * License: MIT | Copyright (c) 2026 Hype Support <jimmywosupport@proton.me>
  *
  * Notice: Heuristic/regex masking reduces accidental PII exposure. Always inspect
@@ -21,8 +21,8 @@ import {
   rehydrateText,
 } from '../lib/core.mjs';
 
-const VERSION = '0.1.0';
-const WEB_URL = 'https://csvcloak.hype-support.workers.dev/';
+const VERSION = '0.2.0';
+const WEB_URL = 'https://csvcloak.com/';
 
 function printHelp() {
   console.log(`
