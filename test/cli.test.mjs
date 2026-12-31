@@ -13,7 +13,7 @@ const BIN = path.resolve('bin/csvcloak.mjs');
 
 test('csvcloak CLI --version', () => {
   const out = execFileSync(process.execPath, [BIN, '--version'], { encoding: 'utf8' }).trim();
-  assert.equal(out, '0.5.0');
+  assert.equal(out, '0.5.1');
 });
 
 test('csvcloak CLI sample -> mask -> rehydrate plaintext & encrypted round-trip', () => {
@@ -310,7 +310,7 @@ test('MCP stdio JSON-RPC server end-to-end: initialize, tools/list, cloak_text, 
     // 1. initialize
     const init = await rpc(1, 'initialize', { protocolVersion: '2025-03-26', capabilities: {}, clientInfo: { name: 'test', version: '1.0' } });
     assert.equal(init.result.serverInfo.name, 'csvcloak');
-    assert.equal(init.result.serverInfo.version, '0.5.0');
+    assert.equal(init.result.serverInfo.version, '0.5.1');
     assert.ok(init.result.capabilities.tools);
 
     // notification emits no response

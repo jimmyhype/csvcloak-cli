@@ -1,6 +1,7 @@
 {
   "name": "csvcloak",
-  "version": "0.5.0",
+  "version": "0.5.1",
+  "mcpName": "io.github.jimmyhype/csvcloak",
   "description": "100% local bank CSV & OFX/QFX/QBO PII anonymizer, folder watcher, optional SimpleFIN Bridge scrubber, AES-256-GCM token vault, and zero-cloud-PII stdio MCP server for Claude Desktop, Cursor & Antigravity.",
   "type": "module",
   "bin": {
@@ -10,7 +11,8 @@
     "bin/",
     "lib/",
     "LICENSE",
-    "README.md"
+    "README.md",
+    "server.json"
   ],
   "scripts": {
     "test": "node --test test/cli.test.mjs"

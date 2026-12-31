@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * CSVCloak CLI & Local Stdio MCP Server — v0.5.0
+ * CSVCloak CLI & Local Stdio MCP Server — v0.5.1
  * 100% Local Bank CSV / OFX / QFX / QBO PII Anonymizer, Folder Watcher,
  * Optional User-Owned SimpleFIN Bridge Fetcher & Zero-Cloud-PII MCP Server.
  *
@@ -28,7 +28,7 @@ import { fetchAndCloakSimpleFin } from '../lib/simplefin.mjs';
 import { expandHome, loadVaultSnapshot, resolvePassphrase, saveVaultSnapshot } from '../lib/vault.mjs';
 import { startFolderWatcher } from '../lib/watch.mjs';
 
-const VERSION = '0.5.0';
+const VERSION = '0.5.1';
 const WEB_URL = 'https://csvcloak.com/';
 
 function printHelp() {
