@@ -2,8 +2,20 @@
 
 100% local bank CSV & **OFX / QFX / QBO** PII anonymizer, **folder watcher**, optional **SimpleFIN Bridge** scrubber, AES-256-GCM token vault, and **zero-cloud-PII stdio MCP server** for Claude Desktop, Cursor, Windsurf, and Antigravity.
 
-**Browser UI, Excel/Sheets Ctrl+V Paste & Pro/CPA Passes:** https://csvcloak.com/
+**Browser UI & 1-Click 150-Row Year-End Demo (Chase + Monarch):** https://csvcloak.com/
+**One-Time Pro ($19) / CPA ($39) Passes:** https://csvcloak.com/#pricing
 **MCP Setup Guide:** https://csvcloak.com/local-mcp-bank-csv-privacy-claude-cursor/
+
+## Web App vs. MIT CLI / MCP Server
+
+The MIT CLI and local stdio MCP server are 100% free and open source. When you want visual side-by-side diff previews, Excel/Google Sheets `Ctrl+V` paste, multi-file Batch ZIP exports, or non-technical team workflows, use the zero-upload browser app (**no subscription — one-time vs. `$99–$249/yr` cloud redaction SaaS**):
+
+| Option | Price | What You Get |
+| --- | --- | --- |
+| **MIT CLI & Local MCP** | **$0 forever** | Unlimited local Node.js CLI (`mask`, `rehydrate`, `watch`, `simplefin`, `mcp`) |
+| **Web Free Tier** | **$0 forever** | Unlimited previews, `Δ $0.00` check, `Ctrl+V` paste, ≤100 combined export rows, ≤50 re-hydrate tokens, 1 preset |
+| [**Pro Pass (2026–2027)**](https://csvcloak.com/#pricing) | **$19 one-time** | Up to **25,000 rows/batch**, full Memo/ACH scrubber, **Batch ZIP**, **AES-256-GCM vault**, unlimited re-hydrate (3 devices, 1 yr) |
+| [**CPA / Team Multi-Client**](https://csvcloak.com/#pricing) | **$39 one-time** | **Unlimited rows**, **unlimited local client presets/wordlists**, Batch ZIP, AES-256-GCM vault, priority support (5 devices, 1 yr) |
 
 ## Local Stdio MCP Server (Claude Desktop / Cursor / Antigravity)
 
@@ -57,6 +69,16 @@ SIMPLEFIN_ACCESS_URL="https://user:pass@bridge.simplefin.org/simplefin" \
 ## Supported Auto-Detect Presets (25 + OFX/QFX/QBO + Generic)
 
 Chase, Bank of America, Citibank, American Express, Capital One, Wells Fargo, TD Bank, Mercury, Relay Financial, Brex, Ramp, Wise (TransferWise), QuickBooks Online (QBO), Xero, Wave Accounting, Gusto, Stripe, PayPal, **Monarch Money, Copilot Money, YNAB, Tiller (Google Sheets), Rocket Money, Empower (Personal Capital), Apple Card**, plus native `.ofx`/`.qfx`/`.qbo` SGML/XML parsing and generic custom CSV/TSV.
+
+## Guides & Workflows
+
+- [Local MCP Server Setup (Claude Desktop, Cursor & Antigravity)](https://csvcloak.com/local-mcp-bank-csv-privacy-claude-cursor/)
+- [Anonymize Chase, Amex, Bank of America & Wells Fargo CSV / QFX / QBO Exports](https://csvcloak.com/anonymize-chase-amex-bofa-wells-fargo-csv/)
+- [Anonymize Monarch Money, YNAB, Tiller, Copilot, Rocket Money, Empower & Apple Card CSVs](https://csvcloak.com/anonymize-monarch-ynab-tiller-copilot-csv/)
+- [Mask QuickBooks Online & Xero CSVs Before AI](https://csvcloak.com/mask-quickbooks-xero-csv-before-ai/)
+- [Anonymize Mercury, Brex, Ramp, Relay, Wise & Gusto CSVs](https://csvcloak.com/anonymize-mercury-brex-ramp-relay-gusto-csv/)
+- [Round-Trip Re-Hydration for AI-Categorized Transactions](https://csvcloak.com/rehydrate-ai-categorized-transactions/)
+- [Client-Side PII Scrubbing for CPAs & Bookkeepers (GLBA Overview)](https://csvcloak.com/client-side-pii-scrubbing-cpa-glba-guide/)
 
 ## Privacy & Honesty Notice
 

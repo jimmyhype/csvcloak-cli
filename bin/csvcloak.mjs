@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * CSVCloak CLI & Local Stdio MCP Server — v0.5.1
+ * CSVCloak CLI & Local Stdio MCP Server — v0.5.2
  * 100% Local Bank CSV / OFX / QFX / QBO PII Anonymizer, Folder Watcher,
  * Optional User-Owned SimpleFIN Bridge Fetcher & Zero-Cloud-PII MCP Server.
  *
@@ -28,7 +28,7 @@ import { fetchAndCloakSimpleFin } from '../lib/simplefin.mjs';
 import { expandHome, loadVaultSnapshot, resolvePassphrase, saveVaultSnapshot } from '../lib/vault.mjs';
 import { startFolderWatcher } from '../lib/watch.mjs';
 
-const VERSION = '0.5.1';
+const VERSION = '0.5.2';
 const WEB_URL = 'https://csvcloak.com/';
 
 function printHelp() {
@@ -294,6 +294,7 @@ async function run() {
       console.log(
         `  Token Map     : ${vaultInfo.path}${vaultInfo.encrypted ? ' [AES-256-GCM encrypted]' : ' [KEEP LOCAL — DO NOT UPLOAD TO AI]'}`,
       );
+      console.log(`  Visual UI     : ${WEB_URL}#pricing (side-by-side diff, Batch ZIP & AES vault — 1-time $19 Pro / $39 CPA)`);
     }
     return;
   }
@@ -352,6 +353,7 @@ async function run() {
         console.log(`  WARNING unmatched/hallucinated tokens: ${restored.unmatchedTokens.join(', ')}`);
       }
       console.log(`  Restored output: ${outPath}`);
+      console.log(`  Visual UI      : ${WEB_URL}#pricing (side-by-side diff, Batch ZIP & AES vault — 1-time $19 Pro / $39 CPA)`);
     }
     return;
   }

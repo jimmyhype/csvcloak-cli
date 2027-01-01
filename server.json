@@ -3,7 +3,7 @@
   "name": "io.github.jimmyhype/csvcloak",
   "title": "CSVCloak",
   "description": "100% local bank CSV & OFX/QFX/QBO PII anonymizer and zero-cloud-PII stdio MCP server.",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "repository": {
     "url": "https://github.com/jimmyhype/csvcloak-cli",
     "source": "github"
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "csvcloak",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "runtimeHint": "npx",
       "runtimeArguments": [
         {
