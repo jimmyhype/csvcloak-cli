@@ -92,6 +92,15 @@ Chase, Bank of America, Citibank, American Express, Capital One, Wells Fargo, TD
 
 - **FormTidy 1099:** https://formtidy1099.com/ — Zero-upload 2026 IRS Form 1099-NEC/MISC IRIS CSV validator & batch ZIP splitter.
 
+## Glama MCP Server Listing
+
+[![CSVCloak MCP server](https://glama.ai/mcp/servers/jimmyhype/csvcloak-cli/badge)](https://glama.ai/mcp/servers/jimmyhype/csvcloak-cli)
+
+Listed on Glama: [glama.ai/mcp/servers/jimmyhype/csvcloak-cli](https://glama.ai/mcp/servers/jimmyhype/csvcloak-cli). You can use the listing to:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## License
 
 MIT © 2026 Hype Support (`jimmywosupport@proton.me`)
