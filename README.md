@@ -1,5 +1,7 @@
 # csvcloak
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jimmyhype-csvcloak-cli-06279a66/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jimmyhype-csvcloak-cli-06279a66)
+
 100% local bank CSV & **OFX / QFX / QBO** PII anonymizer, **folder watcher**, optional **SimpleFIN Bridge** scrubber, AES-256-GCM token vault, and **zero-cloud-PII stdio MCP server** for Claude Desktop, Cursor, Windsurf, and Antigravity.
 
 **Browser UI & 1-Click 150-Row Year-End Demo (Chase + Monarch):** https://csvcloak.com/
